@@ -1,0 +1,12 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0KSeeding database...
+Database seeded successfully!
+[2m5:57:09 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+5:57:09 AM [express] serving on port 5000
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+5:57:13 AM [express] GET /api/financial-years 200 in 4ms :: [{"id":"dc3b9902-57a0-4673-923d-eb7ccb7d41df","year":"2025-2026","startDate":"2025-04-01","endDate":"2026-03-31","isActive":true,"createdAt":"2026-03-26T05:57:08.683Z"},{"id":"eed7758d-d30a-4835-90b8-b5a432d391a1","year":"2024-2025","startDate":"2024-04-01","endDate":"2025-03-31","isActive":false,"createdAt":"2026-03-26T05:57:08.686Z"}]
+5:57:13 AM [express] GET /api/branches 200 in 11ms :: [{"id":"0abde525-4b83-4982-bd3e-9d186c9c77e7","name":"CHENNAI","code":"CHN","address":"Anna Salai, Chennai - 600002","city":"Chennai","createdAt":"2026-03-26T05:57:08.674Z"},{"id":"b5cbdd92-b756-4617-b456-833556e84579","name":"DELHI","code":"DEL","address":"Connaught Place, New Delhi - 110001","city":"New Delhi","createdAt":"2026-03-26T05:57:08.680Z"},{"id":"4de45bc3-5418-4a56-ac3a-e69d4ac81ad2","name":"MUMBAI","code":"MUM","address":"Nariman Point, Mumbai - 400021","city":"Mumbai","createdAt":"2026-03-26T05:57:08.677Z"}]
