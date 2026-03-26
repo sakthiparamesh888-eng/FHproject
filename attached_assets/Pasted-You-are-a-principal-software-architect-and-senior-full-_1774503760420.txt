@@ -1,0 +1,534 @@
+You are a **principal software architect and senior full-stack engineer**.
+
+Your task is to **build a complete production-grade Logistics ERP system** based on the UI screenshots provided.
+
+The ERP must be **fully functional, scalable, and production-ready**.
+
+---
+
+# CRITICAL REQUIREMENTS
+
+The UI from the screenshots must be **replicated exactly**.
+
+Do NOT redesign the UI.
+
+The following must match the screenshots exactly:
+
+• form fields
+• dropdowns
+• tabs
+• tables
+• sidebar structure
+• dashboard cards
+• export module layout
+
+---
+
+# TECH STACK
+
+Frontend
+
+React (Vite)
+React Router
+Axios
+Context API
+Reusable components
+
+Backend
+
+Django
+Django REST Framework
+PostgreSQL
+JWT Authentication
+
+Infrastructure
+
+Docker-ready
+Environment variables
+Production folder structure
+
+---
+
+# PROJECT STRUCTURE
+
+Generate the complete folder structure.
+
+Example:
+
+project-root
+
+backend
+│
+├── accounts
+├── masters
+├── crm
+├── export
+├── import_module
+├── billing
+├── finance
+├── utility
+
+frontend
+│
+├── components
+├── layouts
+├── pages
+├── services
+├── context
+├── routes
+
+---
+
+# SIDEBAR STRUCTURE
+
+Must match screenshots.
+
+Administrator
+Masters
+CRM
+Export
+Import
+Other Services
+Billing
+Accounts
+Utility
+
+Export module must contain:
+
+EXP SEA JOB BOOKING
+EXP AIR JOB BOOKING
+DRAFT
+EXP LR ENTRY
+EXP MIS REPORTS
+EXPENSES REQUEST
+MAIL TRANSACTION
+
+---
+
+# LOGIN PAGE
+
+Fields
+
+Branch Name
+Financial Year
+Username
+Password
+
+Checkbox
+
+Remember Me
+
+Buttons
+
+Submit
+Forgot Password
+Register
+
+Branch and Financial Year must load dynamically from API.
+
+Fallback values if API fails:
+
+Branch → CHENNAI
+Financial Year → 2025-2026
+
+---
+
+# DASHBOARD
+
+Cards
+
+Total Jobs
+Pending Jobs
+Billed Jobs
+Cancelled Jobs
+
+Cards must be clickable.
+
+---
+
+# EXPORT SEA PLANNING MODULE
+
+Create a complex tabbed interface.
+
+Tabs
+
+General
+Operation Details
+Invoice Details
+Container Details
+Vessel Details
+Cost Estimate
+Mail
+
+Each tab must contain the same fields shown in the screenshots.
+
+Forms must save data using APIs.
+
+Tables must display saved records.
+
+---
+
+# TAB 1 — GENERAL
+
+Fields
+
+Job Type
+Type Of Shipment
+Job No
+Job Date
+Client Name
+
+Shipper / Exporter Name
+Consignee Name
+POL
+POD
+
+FPOD
+Clearance Place
+Item Description
+Type Of Commodity
+
+CFS Name
+CHA Name
+Co Loader Name
+Forwarder Name
+
+Overseas Agent Name
+Carrier Name
+Empty Yard Name
+Shipment No
+
+Total Days Of Transit
+Free Days
+Sales Person Name
+Container Booking No
+Remark
+
+Sections
+
+BL Details
+Container Details
+
+---
+
+# TAB 2 — OPERATION DETAILS
+
+Fields
+
+Assessment
+Stuffing
+Transshipment
+Open
+Custom Seal
+
+Carted Date
+Examined Date
+LEO Date
+Handover Date
+
+VGM Updated Date
+FORM 13 Updated Date
+Gate In Date
+
+On Board Date
+Departure Date
+Pre Alert Date
+Delivery Date
+
+Stuffing Report Date
+Allowed for Shipment
+
+Save button.
+
+---
+
+# TAB 3 — INVOICE DETAILS
+
+Fields
+
+Invoice No
+Invoice Date
+Invoice Value
+Currency
+Ex Rate
+Terms
+FOB Value
+
+SB No
+SB Date
+No Of Packages
+Type Of Packages
+Gross Weight
+Net Weight
+CBM
+Unit Type
+
+Buttons
+
+Save
+Clear
+Excel Upload
+
+Table
+
+Invoice No
+Invoice Date
+SB No
+SB Date
+No Of Packages
+Gross Weight
+Net Weight
+CBM
+
+Actions
+
+Edit
+Delete
+
+---
+
+# TAB 4 — CONTAINER DETAILS
+
+Fields
+
+Container Size
+Container No
+Line Seal No
+Custom Seal No
+
+From Place
+To Place
+Transporter Name
+Vehicle No
+
+Driver Mobile
+Empty Pick Up Date
+Gate In Date
+
+NVOC Name
+Remarks
+
+Buttons
+
+Save
+Clear
+Excel Upload
+
+Table
+
+Container No
+Container Type
+Line Seal No
+From Place
+To Place
+Vehicle No
+
+Actions
+
+Edit
+Delete
+
+---
+
+# TAB 5 — VESSEL DETAILS
+
+Fields
+
+POL
+POD
+Vessel Name
+Voyage No
+
+ETD
+ETA
+ROT No
+Via No
+
+Buttons
+
+Save
+Clear
+
+---
+
+# TAB 6 — COST ESTIMATE
+
+Sections
+
+Sales Details
+Purchase Details
+
+Fields
+
+Sales Amount
+Purchase Amount
+Margin
+
+Buttons
+
+Save
+Report
+
+---
+
+# TAB 7 — MAIL
+
+Fields
+
+Mail Option
+Subject
+To Mail
+CC Mail
+Mail Body
+
+Button
+
+Generate Mail
+
+---
+
+# DATABASE MODELS
+
+Create models
+
+Company
+Branch
+FinancialYear
+Customer
+Vendor
+Port
+Carrier
+Agent
+ContainerType
+Currency
+Job
+Container
+Vessel
+Invoice
+
+Fields required
+
+id
+name
+company_id
+created_at
+updated_at
+
+Use proper foreign key relationships.
+
+---
+
+# DJANGO ADMIN PANEL
+
+Register all models.
+
+Admin must allow
+
+Create Branch
+Create Financial Year
+Manage users
+Manage customers
+Manage vendors
+Manage jobs
+
+---
+
+# API ENDPOINTS
+
+Create REST APIs.
+
+Master data
+
+GET /api/branches/
+GET /api/financial-years/
+GET /api/ports/
+GET /api/carriers/
+
+CRUD APIs
+
+/api/customers/
+/api/vendors/
+/api/users/
+/api/jobs/
+
+---
+
+# AUTHENTICATION
+
+JWT authentication.
+
+Endpoints
+
+POST /api/auth/login/
+POST /api/auth/register/
+POST /api/auth/forgot-password/
+
+---
+
+# FRONTEND REQUIREMENTS
+
+Every page must contain:
+
+Tables
+Forms
+Modals
+
+NO EMPTY PAGES.
+
+Every sidebar item must open a working page.
+
+---
+
+# DATA FLOW
+
+Admin Panel
+↓
+Database
+↓
+API
+↓
+React Frontend
+
+---
+
+# RUNNING THE SYSTEM
+
+Backend
+
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+
+Frontend
+
+npm install
+npm run dev
+
+---
+
+# FINAL QA VALIDATION
+
+Ensure
+
+✔ Login works
+✔ Register works
+✔ Dropdowns load from DB
+✔ Sidebar navigation works
+✔ Export module tabs save data
+✔ Tables show records
+✔ No console errors
+✔ No blank pages
+
+---
+
+# OUTPUT REQUIRED
+
+Return
+
+Full Django backend code
+Full React frontend integration
+Database schema
+Admin panel configuration
+API routes
+Confirmation system is production-ready

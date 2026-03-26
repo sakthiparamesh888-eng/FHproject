@@ -1,19 +1,18 @@
+modules = ["nodejs-20", "web", "postgresql-16"]
 run = "npm run dev"
-modules = ["nodejs-20"]
-hidden = [".config", "package-lock.json"]
-entrypoint = "index.html"
+hidden = [".config", ".git", "generated-icon.png", "node_modules", "dist"]
 
 [nix]
 channel = "stable-24_05"
 
-[unitTest]
-language = "nodejs"
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[env]
+PORT = "5000"
 
 [deployment]
-deploymentTarget = "static"
+deploymentTarget = "autoscale"
+run = ["node", "./dist/index.cjs"]
 build = ["npm", "run", "build"]
-publicDir = "dist"
-
-[[ports]]
-localPort = 5173
-externalPort = 80
